@@ -52,7 +52,7 @@ body {
 .logo-text { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 24px; letter-spacing: 0.01em; }
 .logo-amp { color: var(--gold); }
 .header-phone { color: #0b666b; font-size: 16px; font-weight: 600; white-space: nowrap; }
-.logo-size { width: 300px; }
+.logo-size { width: 200px; }
 .hero-video { margin: 0 0 24px; }
 
 /* ---------- Buttons ---------- */
