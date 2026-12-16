@@ -52,7 +52,7 @@ body {
 .logo-text { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: 24px; letter-spacing: 0.01em; }
 .logo-amp { color: var(--gold); }
 .header-phone { color: #0b666b; font-size: 16px; font-weight: 600; white-space: nowrap; }
-.logo-size { width: 200px; }
+.logo-size { width: 2ZZ00px; }
 .hero-video { margin: 0 0 24px; }
 
 /* ---------- Buttons ---------- */
@@ -612,11 +612,7 @@ font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Rob
 .hero-image-placeholder { border: 2px dashed var(--line); border-radius: var(--radius); background: #ffffff; color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; padding: 48px 24px; min-height: 240px; font-size: 15px; }
 
 /* ============================================================
-   DLL theme — sampled live from dll-law.com 2026-12-16
-   Near-black #151417 header/hero/footer, gold-gradient serif
-   headlines (#E9B483 to #E1A677), tan-gold accents #B68C67,
-   red-gradient buttons (#761519 to #8C0C11), slate strip
-   #2D2C34, light sections #E8E8E8 / white, cream #FAF6F3.
+   DLL theme
    ============================================================ */
 body { background: #e8e8e8; color: #1a1a1c; }
 .topbar { background: #151417; color: #d8d3cc; border-bottom: 1px solid #2d2c34; }
