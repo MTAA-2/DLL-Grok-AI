@@ -610,3 +610,60 @@ font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Rob
 .lang-toggle { background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; font: inherit; font-size: 13px; font-weight: 700; color: #0f5e63; cursor: pointer; }
 .lang-toggle:hover { border-color: #0f5e63; }
 .hero-image-placeholder { border: 2px dashed var(--line); border-radius: var(--radius); background: #ffffff; color: var(--muted); display: flex; align-items: center; justify-content: center; text-align: center; padding: 48px 24px; min-height: 240px; font-size: 15px; }
+
+/* ============================================================
+   DLL theme — sampled live from dll-law.com 2026-12-16
+   Near-black #151417 header/hero/footer, gold-gradient serif
+   headlines (#E9B483 to #E1A677), tan-gold accents #B68C67,
+   red-gradient buttons (#761519 to #8C0C11), slate strip
+   #2D2C34, light sections #E8E8E8 / white, cream #FAF6F3.
+   ============================================================ */
+body { background: #e8e8e8; color: #1a1a1c; }
+.topbar { background: #151417; color: #d8d3cc; border-bottom: 1px solid #2d2c34; }
+.topbar .dot { color: #b68c67; }
+.lang-toggle { border-color: #761519; color: #ffffff; background: linear-gradient(90deg, #761419, #890e12); }
+.lang-toggle:hover { border-color: #e9b483; }
+.site-header { background: #151417; color: #ffffff; }
+.logo { color: #ffffff; }
+.logo-text { font-family: "Playfair Display", Georgia, serif; letter-spacing: 0.08em; text-transform: uppercase; font-size: 20px; line-height: 1.25; }
+.logo-sub { display: block; font-family: "Inter", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #b68c67; }
+.header-phone { color: #ffffff; }
+.hero {
+  background:
+    linear-gradient(115deg, rgba(80,23,27,0.55) 0%, rgba(80,23,27,0) 42%),
+    linear-gradient(160deg, #201f22 0%, #131214 70%);
+  color: #ffffff;
+}
+.hero-eyebrow { color: #b68c67; letter-spacing: 0.22em; }
+.hero-title {
+  font-family: "Playfair Display", Georgia, serif;
+  background: linear-gradient(180deg, #e9b483 0%, #e1a677 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; color: transparent;
+}
+.hero-title mark { background: none; color: inherit; -webkit-text-fill-color: transparent; }
+.hero-sub { color: #e8e4de; }
+.hero-note { color: #dfc4a2; }
+.hero-form { background: #faf6f3; color: #1a1a1c; }
+.form-heading { font-family: "Playfair Display", Georgia, serif; background: #f3e7d7; color: #2a0f0a; }
+.btn--cta { background: linear-gradient(90deg, #761519 0%, #7a1317 40%, #830f14 75%, #8c0c11 100%); color: #ffffff; box-shadow: 0 4px 0 #4d0d10; border-radius: 6px; }
+.btn--cta:hover { background: linear-gradient(90deg, #830f14 0%, #8c0c11 100%); }
+.btn--teal { background: linear-gradient(90deg, #761519, #8c0c11); color: #ffffff; border-radius: 6px; }
+.section { background: #e8e8e8; }
+.section:nth-of-type(even) { background: #ffffff; }
+.section-kicker { color: #761519; letter-spacing: 0.22em; }
+.section-title { font-family: "Playfair Display", Georgia, serif; color: #000000; }
+.section-title .accent { color: #761519; }
+.lead { color: #1a1a1c; }
+.card { background: #151417; color: #ffffff; border: none; }
+.card-title { font-family: "Playfair Display", Georgia, serif; color: #dfc4a2; }
+.card p { color: #e8e4de; }
+.faq-item { background: #ffffff; }
+.faq-item h3 { font-family: "Playfair Display", Georgia, serif; color: #000000; }
+.steps .num { background: #761519; color: #ffffff; }
+.hero-image-placeholder { background: #2d2c34; border-color: #b68c67; color: #dfc4a2; }
+.site-footer { background: #151417; color: #e8e4de; }
+.footer-heading { font-family: "Playfair Display", Georgia, serif; color: #ffffff; }
+.footer-text, .footer-nav a, .disclaimer, .footer-base { color: #d8d3cc; }
+.footer-phone { color: #bf936c; }
+.footer-legal a { color: #bf936c; }
