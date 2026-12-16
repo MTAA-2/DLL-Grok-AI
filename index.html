@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok AI Altered Your Photo Without Permission? | DLL</title>
+<meta name="description" content="Reports say Grok AI was used to alter ordinary photos into intimate images without consent. Adults and parents can request a free, confidential case review. You do not need to send any image.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1">
+<!-- Logo/favicon files to drop in: DLL-logo.webp, DLL-favicon.png -->
+<link rel="icon" href="DLL-favicon.png" sizes="32x32">
+<meta property="og:title" content="Grok AI Altered Your Photo Without Permission? | DLL">
+<meta property="og:description" content="Reports say Grok AI was used to alter ordinary photos into intimate images without consent. Adults and parents can request a free, confidential case review.">
+<meta property="og:type" content="website">
+<!-- TODO: replace YOUR-DOMAIN-HERE with the deploy domain and add the hero image file -->
+<meta property="og:image" content="https://YOUR-DOMAIN-HERE/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- MTAA CIPA Block — must come FIRST -->
+<script src="https://geo.mtaa.ai/block.js"></script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', "1238664640565416");
+fbq('track', "ViewContent");
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1238664640565416&ev=ViewContent&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-trust" data-i18n="topbar"><strong>Free Case Review</strong> <span class="dot" aria-hidden="true">&middot;</span> 100% Confidential</span>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Cambiar a español">Español</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/">
+      <!-- Logo file: drop DLL-logo.webp into this folder -->
+      <span class="logo-text">DLL</span>
+    </a>
+    <div><span data-i18n="callus">Call Us:</span> <a class="header-phone" href="tel:+10000000000"><strong>[phone]</strong></a></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-eyebrow" data-i18n="eyebrow">Grok AI Image Reports</p>
+      <h1 class="hero-title" data-i18n="h1">It Started With an Ordinary Photo.<span class="l2"><mark>A Fake Intimate Image Is Not Your Fault.</mark></span></h1>
+      <p class="hero-sub" data-i18n="herosub">Reports say Grok AI was used to alter ordinary photos into intimate images without permission. If that happened to you, or to your child, you can ask a lawyer to review it privately.</p>
+      <p class="hero-note" data-i18n="heronote">Free, confidential review. You do not need to send any image.</p>
+    </div>
+
+    <div class="hero-form" id="form">
+      <h2 class="form-heading" data-i18n="formheading">Request a Private Review</h2>
+      <p class="form-sub" data-i18n="formsub">Answer a few questions. Please do not send, upload, or link to any intimate image. Your answers are confidential.</p>
+      <div class="form-frame">
+<!-- TODO: placeholder embed (formId 18). Swap in the DLL form embed before launch. -->
+<script>
+(function () {
+  "use strict";
+  var config = {"url":"https://forms.mtaa.ai/f/nf_3270a8a1b0e4425cb70e9f97f2fa5a3c?embed=1","formId":18,"title":"Form"};
+  var script = document.currentScript;
+  if (!script || !script.parentNode) return;
+  var url = new URL(config.url);
+  var origin = url.origin;
+  url.searchParams.set("parentOrigin", window.location.origin);
+  // The form is the reason the visitor is on this page, so it is never lazy:
+  // a deferred iframe costs the whole shell round trip after layout. The
+  // preconnect gets the TLS handshake out of the way while the page paints.
+  var preconnect = document.createElement("link");
+  preconnect.rel = "preconnect";
+  preconnect.href = origin;
+  var frame = document.createElement("iframe");
+  frame.src = url.toString();
+  frame.title = config.title;
+  frame.width = "100%";
+  frame.height = "720";
+  frame.style.border = "0";
+  frame.style.display = "block";
+  frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+  var session = null;
+  var submitted = false;
+  var rechecking = false;
+  function cleanUrl(value) {
+    try {
+      var parsed = new URL(value);
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return null;
+      var clean = parsed.origin + parsed.pathname;
+      return clean.length <= 2048 ? clean : null;
+    } catch (_) { return null; }
+  }
+  // One id for this page session, reused by the browser event and by the
+  // server's Conversions API copy of it. A UUID when the browser can make one,
+  // 32 random hex characters when it only has getRandomValues, and a
+  // Math.random string on the oldest browsers: an id that is merely unlikely to
+  // repeat still beats no event at all.
+  function eventBase() {
+    var api = window.crypto;
+    try {
+      if (api && typeof api.randomUUID === "function") {
+        var uuid = api.randomUUID();
+        if (typeof uuid === "string" && /^[A-Za-z0-9-]{8,64}$/.test(uuid)) return uuid;
+      }
+      if (api && typeof api.getRandomValues === "function" && typeof Uint8Array === "function") {
+        var bytes = api.getRandomValues(new Uint8Array(16));
+        var hex = "";
+        for (var index = 0; index < bytes.length; index += 1) hex += (bytes[index] + 256).toString(16).slice(-2);
+        if (/^[a-f0-9]{32}$/.test(hex)) return hex;
+      }
+    } catch (_) { /* fall through to the arithmetic fallback */ }
+    var random = "";
+    while (random.length < 32) random += ("0000000" + Math.floor(Math.random() * 4294967296).toString(16)).slice(-8);
+    return random.slice(0, 32);
+  }
+  function cookieValue(name) {
+    // A hardened host page can make cookie access throw outright. The lead
+    // still has to be reported, just without Meta's own cookies.
+    var jar = "";
+    try { jar = typeof document.cookie === "string" ? document.cookie : ""; } catch (_) { jar = ""; }
+    var parts = jar.split(";");
+    for (var index = 0; index < parts.length; index += 1) {
+      var separator = parts[index].indexOf("=");
+      if (separator < 1 || parts[index].slice(0, separator).trim() !== name) continue;
+      var value = parts[index].slice(separator + 1).trim();
+      return value.length > 0 && value.length <= 512 ? value : null;
+    }
+    return null;
+  }
+  function blocked() {
+    return window.__MTAA_PIXEL_BLOCKED === true;
+  }
+  // A blocked visitor is never given a cookie of ours, first-party or not, and
+  // nothing new is read from their jar either: their state stays exactly what
+  // it was before this generation existed.
+  // Only an id shaped like an id is stored. A click id is a URL parameter, and
+  // one carrying a semicolon would otherwise write the attributes after it: an
+  // exotic click still travels in the attribution, it just is not persisted.
+  function writeCookie(name, value) {
+    if (blocked() || !/^[A-Za-z0-9._-]{1,512}$/.test(value)) return;
+    try {
+      document.cookie = name + "=" + value + "; Max-Age=7776000; Path=/; SameSite=Lax"
+        + (window.location.protocol === "https:" ? "; Secure" : "");
+    } catch (_) {
+      // A hardened page simply keeps no id of its own.
+    }
+  }
+  var ownBrowserId = null;
+  var ownClickId = null;
+  // Meta's own browser id when the pixel wrote one; the id we kept from an
+  // earlier visit next; and otherwise one in Meta's own format, stored first
+  // party. The built value is remembered so a page that refuses the cookie
+  // still reports one id for the visit instead of a new one each time.
+  function browserCookie() {
+    var stored = cookieValue("_fbp");
+    if (stored) return stored;
+    if (blocked()) return null;
+    var kept = cookieValue("mtaa_fbp");
+    if (kept) return kept;
+    if (ownBrowserId) return ownBrowserId;
+    var digits = "";
+    while (digits.length < 10) digits += String(Math.floor(Math.random() * 10));
+    ownBrowserId = "fb.1." + Date.now() + "." + digits;
+    writeCookie("mtaa_fbp", ownBrowserId);
+    return ownBrowserId;
+  }
+  // Meta's own click cookie when it exists; otherwise the one the pixel would
+  // have written for this click, in the same format and timestamped now, now
+  // also kept first party so a return visit still carries the click.
+  function clickCookie(landing) {
+    var stored = cookieValue("_fbc");
+    if (stored) return stored;
+    var kept = blocked() ? null : cookieValue("mtaa_fbc");
+    if (kept) return kept;
+    if (ownClickId) return ownClickId;
+    var clickId = landing.searchParams.get("fbclid");
+    if (!clickId) return null;
+    var built = "fb.1." + Date.now() + "." + clickId;
+    if (built.length > 512) return null;
+    ownClickId = built;
+    writeCookie("mtaa_fbc", built);
+    return built;
+  }
+  var eventId = eventBase();
+  function attribution() {
+    var result = {};
+    var landing = new URL(window.location.href);
+    var clean = cleanUrl(landing.href);
+    if (clean) result.landingUrl = clean;
+    var referrer = cleanUrl(document.referrer);
+    if (referrer) result.referrer = referrer;
+    ["source", "medium", "campaign", "term", "content"].forEach(function (key) {
+      var value = landing.searchParams.get("utm_" + key);
+      if (value && value.length <= 2048) result[key] = value;
+    });
+    // The pixel carriers travel as ordinary click ids: the event id this page
+    // will report, the browser and click ids, the compliance block flag,
+    // whether the host page could fire its browser pixel, and this snippet's
+    // own generation.
+    // They go in FIRST: the iframe runtime keeps only the first twenty click
+    // ids, and these six are the ones that must never be the entries dropped.
+    var clicks = {};
+    clicks.mtaa_eid = eventId;
+    var browserId = browserCookie();
+    if (browserId) clicks.fbp = browserId;
+    var clickId = clickCookie(landing);
+    if (clickId) clicks.fbc = clickId;
+    if (blocked()) clicks.mtaa_pixel_blocked = "1";
+    // Record whether this host page could fire its own browser pixel.
+    clicks.mtaa_fbq = (!blocked() && typeof window.fbq === "function") ? "1" : "0";
+    // Which snippet this page has pasted, so a lead whose events look wrong can
+    // be traced to a landing page that needs re-copying.
+    clicks.mtaa_v = "3";
+    // The last six are Facebook's campaign, adset and ad ids in both spellings
+    // the ad templates use. An Unbounce page carries them as hidden inputs; a
+    // native form has none, so the landing URL is the only place they exist and
+    // the lead's source_campaign/adset/ad columns stay empty without them.
+    ["gclid", "fbclid", "msclkid", "cid", "campaign_id", "asid", "adset_id", "aid", "ad_id"].forEach(function (key) {
+      var value = landing.searchParams.get(key);
+      if (value && value.length <= 512) clicks[key] = value;
+    });
+    if (Object.keys(clicks).length) result.clickIds = clicks;
+    return result;
+  }
+  function trackLead(outcome) {
+    if (blocked() || typeof window.fbq !== "function") return;
+    try {
+      window.fbq("track", "Lead", {}, { eventID: eventId });
+      if (outcome === "fql") window.fbq("trackCustom", "QualifiedLead", {}, { eventID: eventId + "_q" });
+    } catch (_) {
+      // A broken host pixel must never reach the lander or the form.
+    }
+  }
+  // The events the FORM named, each on the id of its own moment, so the
+  // server's Conversions API copy pairs with it whatever name was chosen.
+  function trackEvents(events, value, currency) {
+    if (blocked() || typeof window.fbq !== "function") return;
+    try {
+      for (var index = 0; index < events.length; index += 1) {
+        var entry = events[index];
+        var data = entry.name === "Purchase" ? { value: value, currency: currency } : {};
+        window.fbq(entry.standard ? "track" : "trackCustom", entry.name, data, { eventID: eventId + entry.suffix });
+      }
+    } catch (_) {
+      // A broken host pixel must never reach the lander or the form.
+    }
+  }
+  // Only the moments the runtime can post, and only with the names that moment
+  // may carry: a page may not be talked into firing an arbitrary event, nor the
+  // same moment twice, by anything that gets a message past the origin and
+  // session checks. "" is the submitted moment and "_q" the qualified one.
+  var MOMENT_NAMES = { "": ["Lead"], _q: ["QualifiedLead", "SubmitApplication", "Purchase"] };
+  function plannedEvents(data) {
+    var events = data.events;
+    if (!Array.isArray(events) || events.length < 1 || events.length > 2) return null;
+    var purchase = false;
+    var moments = [];
+    for (var index = 0; index < events.length; index += 1) {
+      var entry = events[index];
+      if (!entry || typeof entry !== "object" || Array.isArray(entry) || Object.keys(entry).length !== 3
+        || (entry.suffix !== "" && entry.suffix !== "_q")
+        || moments.indexOf(entry.suffix) >= 0
+        || MOMENT_NAMES[entry.suffix].indexOf(entry.name) < 0
+        || typeof entry.standard !== "boolean"
+        // QualifiedLead is the one custom event; every other name is standard.
+        || entry.standard === (entry.name === "QualifiedLead")) return null;
+      moments.push(entry.suffix);
+      if (entry.name === "Purchase") purchase = true;
+    }
+    var keys = Object.keys(data).length;
+    if (!purchase) return keys === 4 ? events : null;
+    if (keys !== 6 || typeof data.value !== "number" || !Number.isFinite(data.value) || data.value < 0
+      || data.currency !== "USD") return null;
+    return events;
+  }
+  var reported = null;
+  function postAttribution() {
+    // A re-check can fire after the page has taken the form off the DOM, where
+    // the frame no longer has a window to talk to. Nothing this script does may
+    // throw on a client's landing page.
+    if (!frame || !frame.contentWindow) return;
+    var next = attribution();
+    try {
+      frame.contentWindow.postMessage({ type: "mtaa-form:attribution", sessionId: session, attribution: next }, origin);
+      reported = next;
+    } catch (_) {
+      // Nothing was delivered, so the next re-check tries again.
+    }
+  }
+  // A lander's own pixel often initialises after this form has loaded, and the
+  // lead would otherwise be reported without the cookies it then wrote. Only
+  // Meta's own two can change under us; ours are written once and kept.
+  function recheck() {
+    if (submitted || !session) return;
+    var before = (reported && reported.clickIds) || {};
+    var after = attribution().clickIds || {};
+    if (before.fbp === after.fbp && before.fbc === after.fbc) return;
+    postAttribution();
+  }
+  /* mtaa-host:start */
+  var hostOn = true;
+  var hostStarted = false;
+  var hostViewTimer = null;
+  var hostViewObserver = null;
+  var hostViewSeen = false;
+  var hostScrollListener = null;
+  var hostScrollFrame = false;
+  var hostDepth = 0;
+  function hostRun(task) {
+    if (!hostOn) return;
+    try { task(); } catch (_) { hostOn = false; }
+  }
+  function hostPost(message) {
+    if (frame && frame.contentWindow) frame.contentWindow.postMessage(message, origin);
+  }
+  function hostReady() {
+    hostRun(function () {
+      if (hostStarted) return;
+      hostStarted = true;
+      if (window.performance && typeof window.performance.now === "function") {
+        var top = frame.getBoundingClientRect().top + (window.scrollY || 0);
+        hostPost({ type: "mtaa-form:host", e: "host_context", age: Math.round(window.performance.now()), fold: top >= 0 && top <= window.innerHeight });
+      }
+      if (typeof window.IntersectionObserver === "function" && typeof setTimeout === "function" && typeof clearTimeout === "function") {
+        hostViewObserver = new window.IntersectionObserver(function (entries) {
+          hostRun(function () {
+            if (hostViewSeen) return;
+            var visible = entries[0] && entries[0].target === frame && entries[0].intersectionRatio >= 0.5;
+            if (visible && hostViewTimer === null) {
+              hostViewTimer = setTimeout(function () {
+                hostRun(function () {
+                  hostViewTimer = null;
+                  hostViewSeen = true;
+                  if (hostViewObserver) hostViewObserver.disconnect();
+                  hostViewObserver = null;
+                  hostPost({ type: "mtaa-form:host", e: "form_in_view" });
+                });
+              }, 1000);
+            } else if (!visible && hostViewTimer !== null) {
+              clearTimeout(hostViewTimer);
+              hostViewTimer = null;
+            }
+          });
+        }, { threshold: 0.5 });
+        hostViewObserver.observe(frame);
+      }
+      if (typeof window.requestAnimationFrame === "function") {
+        hostScrollListener = function () {
+          hostRun(function () {
+            if (hostScrollFrame) return;
+            hostScrollFrame = true;
+            window.requestAnimationFrame(function () {
+              hostRun(function () {
+                hostScrollFrame = false;
+                var height = document.documentElement.scrollHeight;
+                if (!height) return;
+                var before = hostDepth;
+                hostDepth = Math.max(hostDepth, 100 * ((window.scrollY || 0) + window.innerHeight) / height);
+                [25, 50, 75, 100].forEach(function (depth) {
+                  if (before < depth && hostDepth >= depth) hostPost({ type: "mtaa-form:host", e: "host_scroll", d: depth });
+                });
+                if (hostDepth >= 100) window.removeEventListener("scroll", hostScrollListener);
+              });
+            });
+          });
+        };
+        window.addEventListener("scroll", hostScrollListener, { passive: true });
+        hostScrollListener();
+      }
+    });
+  }
+  /* mtaa-host:end */
+  window.addEventListener("message", function (event) {
+    if (event.origin !== origin || event.source !== frame.contentWindow) return;
+    var data = event.data;
+    if (!data || typeof data !== "object" || Array.isArray(data) || data.formId !== config.formId) return;
+    if (data.type === "mtaa-form:ready") {
+      if (Object.keys(data).length !== 3 || typeof data.sessionId !== "string"
+        || !/^[A-Za-z0-9_-]{8,128}$/.test(data.sessionId)) return;
+      session = data.sessionId;
+      postAttribution();
+      hostReady();
+      // One set of re-checks per page, however many times the form announces
+      // itself: a remounted iframe must not multiply the timers.
+      if (!rechecking && typeof setTimeout === "function") {
+        rechecking = true;
+        setTimeout(recheck, 2000);
+        setTimeout(recheck, 5000);
+        setTimeout(recheck, 15000);
+      }
+    } else if (data.type === "mtaa-form:resize") {
+      if (Object.keys(data).length !== 4 || !session || data.sessionId !== session
+        || typeof data.height !== "number" || !Number.isFinite(data.height) || data.height <= 0) return;
+      frame.height = String(Math.min(10000, Math.max(320, Math.ceil(data.height))));
+      recheck();
+    } else if (data.type === "mtaa-form:meta-events") {
+      if (!session || data.sessionId !== session || submitted) return;
+      var planned = plannedEvents(data);
+      if (!planned) return;
+      submitted = true;
+      trackEvents(planned, data.value, data.currency);
+    } else if (data.type === "mtaa-form:submitted") {
+      // Older published forms post only this message, and a current one posts
+      // it after the plan above. One flag covers both, so a lead is counted
+      // once whichever of them this page understands.
+      if (Object.keys(data).length !== 4 || !session || data.sessionId !== session || submitted
+        || (data.outcome !== "fql" && data.outcome !== "valid_non_fql")) return;
+      submitted = true;
+      trackLead(data.outcome);
+    }
+  });
+  script.parentNode.insertBefore(preconnect, script);
+  script.parentNode.insertBefore(frame, script);
+})();
+</script>
+      </div>
+      <p class="form-privacy" data-i18n="formprivacy">The information you submit will be used solely to evaluate your potential legal claim and to communicate with you about it.</p>
+      <aside class="breaks">
+        <span data-i18n="safetyaside">If a child may be in danger right now, contact local law enforcement or the National Center for Missing &amp; Exploited Children at 1-800-843-5678.</span>
+      </aside>
+    </div>
+    <figure class="hero-image">
+      <div class="hero-image-placeholder" data-i18n="heroimg">[ Photo placeholder — suggested image: a phone beside a school backpack. No child appears. ]</div>
+    </figure>
+  </div>
+</section>
+
+<main class="content">
+
+<section class="section section--after-hero" id="reported">
+  <div class="container">
+    <p class="section-kicker" data-i18n="s1kicker">What Is Being Reported</p>
+    <h2 class="section-title" data-i18n="s1title">Ordinary Photos, <span class="accent">Altered Without Permission</span></h2>
+    <p class="lead" data-i18n="s1lead">In November 2026, Oregon and Virginia announced lawsuits alleging that Grok, the AI tool on X, enabled people to create sexualized images of others without their consent — including by replying to an ordinary photo and asking the tool to alter it. These are allegations in court filings; they do not establish liability in any individual case.</p>
+    <p data-i18n="s1p2">Oregon cited an estimate of roughly 3 million sexualized images posted by the @grok account on X over about eleven days around the start of 2026, with about 23,000 appearing to depict children. Those totals cannot establish how many people have viable claims — each report has to be reviewed on its own facts.</p>
+    <p data-i18n="s1p3">A family may first learn of it from a school, a friend, or an investigator. An adult may find that a photo they posted was altered and shared. Either way, you can ask what your options are — even if the post is gone, and even if you do not know exactly which tool or setting was used.</p>
+    <p class="center"><a class="btn btn--cta" href="#form" data-i18n="cta">REQUEST A PRIVATE REVIEW</a></p>
+  </div>
+</section>
+
+<section class="section" id="qualify">
+  <div class="container">
+    <p class="section-kicker" data-i18n="s2kicker">Who This Review Is For</p>
+    <h2 class="section-title" data-i18n="s2title">You May Qualify <span class="accent">If&hellip;</span></h2>
+    <div class="card-grid">
+      <div class="card"><h3 class="card-title" data-i18n="c1t">You Are an Adult Who Was Depicted</h3><p data-i18n="c1p">A recognizable intimate image or video of you was created with AI without your permission, whether or not it was shared.</p></div>
+      <div class="card"><h3 class="card-title" data-i18n="c2t">You Are a Parent or Guardian</h3><p data-i18n="c2p">Your child's photo was altered, or you were told it may have been. A parent or legal guardian can request the review — your child does not need to be involved.</p></div>
+      <div class="card"><h3 class="card-title" data-i18n="c3t">You Never Used Grok</h3><p data-i18n="c3p">Many reports involve someone else altering a photo. You do not need to have used Grok, or even posted the original photo yourself, to ask for a review.</p></div>
+      <div class="card"><h3 class="card-title" data-i18n="c4t">You Don't Know the Setting</h3><p data-i18n="c4p">Some reports name a Grok Imagine preset called "Spicy Mode"; others involve replies on X. "I don't know" is a valid answer — it does not close your review.</p></div>
+    </div>
+    <p class="center"><a class="btn btn--cta" href="#form" data-i18n="cta">REQUEST A PRIVATE REVIEW</a></p>
+  </div>
+</section>
+
+<section class="section" id="safety">
+  <div class="container">
+    <p class="section-kicker" data-i18n="s3kicker">Protecting Yourself and Your Child</p>
+    <h2 class="section-title" data-i18n="s3title">What to Do — <span class="accent">and What Not to Do</span></h2>
+    <p class="lead" data-i18n="s3lead"><strong>Please do not download, copy, screenshot, forward, or send any intimate image</strong> — to us or to anyone. You do not need the image to request a review, and keeping or sharing it can cause further harm.</p>
+    <p data-i18n="s3p2">What can help instead: note where and when you saw it or learned of it, who alerted you, and whether you received any notice from a platform, school, or investigator. Keep any report numbers or removal confirmations. The firm can talk through the rest with you.</p>
+    <p data-i18n="s3p3">For removal help, the National Center for Missing &amp; Exploited Children runs the CyberTipline and the Take It Down service for images of minors. Adults can also report nonconsensual images to the platform where they appeared.</p>
+    <p>
+      <a href="https://report.cybertip.org/" target="_blank" rel="noopener">NCMEC CyberTipline</a> &middot;
+      <a href="https://takeitdown.ncmec.org/" target="_blank" rel="noopener">NCMEC Take It Down</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="next-steps">
+  <div class="container">
+    <h2 class="section-title" data-i18n="s4title">What Happens <span class="accent">Next</span></h2>
+    <ol class="steps">
+      <li><span class="num">1</span><span data-i18n="step1"><strong>You send your answers</strong>Only your role, your state, and a safe way to reach you.</span></li>
+      <li><span class="num">2</span><span data-i18n="step2"><strong>The firm reviews them</strong>A lawyer looks at what is known and what can be verified.</span></li>
+      <li><span class="num">3</span><span data-i18n="step3"><strong>Someone from the firm contacts you</strong>At a safe time, to discuss your options. You can skip any question.</span></li>
+    </ol>
+    <p class="center"><a class="btn btn--cta" href="#form" data-i18n="cta">REQUEST A PRIVATE REVIEW</a></p>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="container">
+    <h2 class="section-title" data-i18n="faqtitle">Frequently <span class="accent">Asked Questions</span></h2>
+    <div class="faq-item"><h3 data-i18n="q1">Do I need to send the image?</h3><p data-i18n="a1">No. Please do not send, upload, or link to any intimate image. A description of what you know — where it appeared, when, and how you learned of it — is enough to start.</p></div>
+    <div class="faq-item"><h3 data-i18n="q2">What if I don't know whether Grok was used?</h3><p data-i18n="a2">You can still request a review. Tell us what points to Grok, if anything — a reply on X, a platform notice, an investigator's statement — and the firm will check what can be verified. Not knowing does not disqualify you.</p></div>
+    <div class="faq-item"><h3 data-i18n="q3">The post is gone. Is it too late?</h3><p data-i18n="a3">Not necessarily. A lawyer can discuss what happened even if the post was removed. Any deadlines depend on your state and the facts, which is one reason to ask sooner rather than later.</p></div>
+    <div class="faq-item"><h3 data-i18n="q4">Will my child have to be involved?</h3><p data-i18n="a4">A parent or legal guardian makes the request and speaks with the firm. The first conversation is with you, and you can ask how any next step would work before deciding anything.</p></div>
+    <div class="faq-item"><h3 data-i18n="q5">Does submitting this form enroll me in a lawsuit?</h3><p data-i18n="a5">No. Submitting this form does not create an attorney-client relationship and does not enroll you in any lawsuit.</p></div>
+    <div class="faq-item"><h3 data-i18n="q6">Is my information confidential?</h3><p data-i18n="a6">Your answers are used solely to evaluate your potential claim and to communicate with you about it. You choose a safe way and time for the firm to contact you.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <p class="section-kicker center" data-i18n="finalkicker">Free and Confidential</p>
+    <h2 class="section-title" style="margin-left:auto;margin-right:auto;text-align:center;" data-i18n="finaltitle">The Image Was Fake. The Harm Was Real.</h2>
+    <p class="lead center" style="margin-left:auto;margin-right:auto;" data-i18n="finallead">If an AI tool altered your photo, or your child's, without permission, you can ask a lawyer to review it privately.</p>
+    <p class="center"><a class="btn btn--cta" href="#form" data-i18n="cta">REQUEST A PRIVATE REVIEW</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="contact">Contact</h3>
+        <p class="footer-text">DLL<br>[street address, city, state ZIP]</p>
+        <p class="footer-text"><a class="footer-phone" href="tel:+10000000000">[phone]</a></p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="quicklinks">Quick Links</h3>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#form" data-i18n="link1">Request a Private Review</a>
+          <a href="#reported" data-i18n="link2">What Is Being Reported</a>
+          <a href="#qualify" data-i18n="link3">Who This Review Is For</a>
+          <a href="#faq" data-i18n="link4">Questions Answered</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading" data-i18n="link1">Request a Private Review</h3>
+        <p class="footer-text" data-i18n="footcta">A few questions. About 2 minutes.</p>
+        <a class="btn btn--teal" href="#form" data-i18n="link1">Request a Private Review</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p data-i18n="disclaimer1"><strong>Attorney advertising.</strong> [Responsible attorney name] is responsible for this page. DLL, [street address, city, state ZIP]. [phone].</p>
+      <p data-i18n="disclaimer2">This page describes allegations made in lawsuits and public reports. Allegations are not proof, and nothing here establishes that any company or person violated the law or is liable in any individual case. DLL is not affiliated with xAI, X, or Grok.</p>
+      <p data-i18n="disclaimer3">Sending this form does not create an attorney-client relationship and does not enroll you in any lawsuit. Every case is different. Past results do not guarantee future results, and no one can promise you will recover money.</p>
+    </div>
+    <div class="footer-base">
+      <p data-i18n="copyright">&copy; 2026 DLL. All rights reserved.</p>
+      <nav class="footer-legal" aria-label="Legal">
+        <a target="_blank" href="privacy-policy.html" data-i18n="privacy">Privacy Policy</a>
+        <span class="dot" aria-hidden="true">&middot;</span>
+        <a target="_blank" href="disclaimer.html" data-i18n="disclaimerlink">Disclaimer</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* English / Español toggle. Page text swaps in place; the form
+   iframe is cross-origin and keeps its own language until the
+   form itself is configured in Spanish. */
+(function () {
+  var dict = {"topbar": {"en": "<strong>Free Case Review</strong> <span class=\"dot\" aria-hidden=\"true\">&middot;</span> 100% Confidential", "es": "<strong>Revisión gratuita de su caso</strong> <span class=\"dot\" aria-hidden=\"true\">&middot;</span> 100% confidencial"}, "callus": {"en": "Call Us:", "es": "Llámenos:"}, "eyebrow": {"en": "Grok AI Image Reports", "es": "Reportes de imágenes de Grok AI"}, "h1": {"en": "It Started With an Ordinary Photo.<span class=\"l2\"><mark>A Fake Intimate Image Is Not Your Fault.</mark></span>", "es": "Comenzó con una foto común.<span class=\"l2\"><mark>Una imagen íntima falsa no es su culpa.</mark></span>"}, "herosub": {"en": "Reports say Grok AI was used to alter ordinary photos into intimate images without permission. If that happened to you, or to your child, you can ask a lawyer to review it privately.", "es": "Según los reportes, Grok AI fue utilizado para alterar fotos comunes y convertirlas en imágenes íntimas sin permiso. Si eso le sucedió a usted, o a su hijo o hija, puede pedir que un abogado lo revise en privado."}, "heronote": {"en": "Free, confidential review. You do not need to send any image.", "es": "Revisión gratuita y confidencial. No necesita enviar ninguna imagen."}, "formheading": {"en": "Request a Private Review", "es": "Solicitar una revisión privada"}, "formsub": {"en": "Answer a few questions. Please do not send, upload, or link to any intimate image. Your answers are confidential.", "es": "Responda algunas preguntas. Por favor no envíe, suba ni enlace ninguna imagen íntima. Sus respuestas son confidenciales."}, "formprivacy": {"en": "The information you submit will be used solely to evaluate your potential legal claim and to communicate with you about it.", "es": "La información que envíe se utilizará únicamente para evaluar su posible reclamación legal y para comunicarnos con usted al respecto."}, "safetyaside": {"en": "If a child may be in danger right now, contact local law enforcement or the National Center for Missing &amp; Exploited Children at 1-800-843-5678.", "es": "Si un menor podría estar en peligro ahora mismo, comuníquese con las autoridades locales o con el National Center for Missing &amp; Exploited Children al 1-800-843-5678."}, "heroimg": {"en": "[ Photo placeholder — suggested image: a phone beside a school backpack. No child appears. ]", "es": "[ Espacio para foto: imagen sugerida, un teléfono junto a una mochila escolar. No aparece ningún menor. ]"}, "cta": {"en": "REQUEST A PRIVATE REVIEW", "es": "SOLICITAR UNA REVISIÓN PRIVADA"}, "s1kicker": {"en": "What Is Being Reported", "es": "Qué se está reportando"}, "s1title": {"en": "Ordinary Photos, <span class=\"accent\">Altered Without Permission</span>", "es": "Fotos comunes, <span class=\"accent\">alteradas sin permiso</span>"}, "s1lead": {"en": "In November 2026, Oregon and Virginia announced lawsuits alleging that Grok, the AI tool on X, enabled people to create sexualized images of others without their consent — including by replying to an ordinary photo and asking the tool to alter it. These are allegations in court filings; they do not establish liability in any individual case.", "es": "En noviembre de 2026, Oregón y Virginia anunciaron demandas alegando que Grok, la herramienta de inteligencia artificial en X, permitió crear imágenes sexualizadas de otras personas sin su consentimiento, incluso respondiendo a una foto común y pidiendo a la herramienta que la alterara. Son alegaciones en documentos judiciales; no establecen responsabilidad en ningún caso individual."}, "s1p2": {"en": "Oregon cited an estimate of roughly 3 million sexualized images posted by the @grok account on X over about eleven days around the start of 2026, with about 23,000 appearing to depict children. Those totals cannot establish how many people have viable claims — each report has to be reviewed on its own facts.", "es": "Oregón citó una estimación de aproximadamente 3 millones de imágenes sexualizadas publicadas por la cuenta @grok en X durante unos once días a comienzos de 2026, de las cuales unas 23,000 parecían mostrar a menores. Esos totales no pueden establecer cuántas personas tienen reclamaciones viables; cada reporte debe revisarse según sus propios hechos."}, "s1p3": {"en": "A family may first learn of it from a school, a friend, or an investigator. An adult may find that a photo they posted was altered and shared. Either way, you can ask what your options are — even if the post is gone, and even if you do not know exactly which tool or setting was used.", "es": "Una familia puede enterarse primero por una escuela, un amigo o un investigador. Un adulto puede descubrir que una foto que publicó fue alterada y compartida. En cualquier caso, puede preguntar cuáles son sus opciones, incluso si la publicación ya no existe e incluso si no sabe exactamente qué herramienta o ajuste se utilizó."}, "s2kicker": {"en": "Who This Review Is For", "es": "Para quién es esta revisión"}, "s2title": {"en": "You May Qualify <span class=\"accent\">If&hellip;</span>", "es": "Usted podría calificar <span class=\"accent\">si&hellip;</span>"}, "c1t": {"en": "You Are an Adult Who Was Depicted", "es": "Usted es un adulto que fue representado"}, "c1p": {"en": "A recognizable intimate image or video of you was created with AI without your permission, whether or not it was shared.", "es": "Se creó con inteligencia artificial una imagen o video íntimo reconocible de usted sin su permiso, haya sido compartido o no."}, "c2t": {"en": "You Are a Parent or Guardian", "es": "Usted es padre, madre o tutor"}, "c2p": {"en": "Your child's photo was altered, or you were told it may have been. A parent or legal guardian can request the review — your child does not need to be involved.", "es": "La foto de su hijo o hija fue alterada, o le dijeron que podría haberlo sido. Un padre, madre o tutor legal puede solicitar la revisión; su hijo o hija no necesita participar."}, "c3t": {"en": "You Never Used Grok", "es": "Usted nunca usó Grok"}, "c3p": {"en": "Many reports involve someone else altering a photo. You do not need to have used Grok, or even posted the original photo yourself, to ask for a review.", "es": "Muchos reportes involucran a otra persona alterando una foto. No necesita haber usado Grok, ni siquiera haber publicado usted la foto original, para pedir una revisión."}, "c4t": {"en": "You Don't Know the Setting", "es": "No sabe qué ajuste se usó"}, "c4p": {"en": "Some reports name a Grok Imagine preset called \"Spicy Mode\"; others involve replies on X. \"I don't know\" is a valid answer — it does not close your review.", "es": "Algunos reportes mencionan un ajuste de Grok Imagine llamado \"Spicy Mode\"; otros involucran respuestas en X. \"No lo sé\" es una respuesta válida; no cierra su revisión."}, "s3kicker": {"en": "Protecting Yourself and Your Child", "es": "Protéjase a usted y a su hijo o hija"}, "s3title": {"en": "What to Do — <span class=\"accent\">and What Not to Do</span>", "es": "Qué hacer, <span class=\"accent\">y qué no hacer</span>"}, "s3lead": {"en": "<strong>Please do not download, copy, screenshot, forward, or send any intimate image</strong> — to us or to anyone. You do not need the image to request a review, and keeping or sharing it can cause further harm.", "es": "<strong>Por favor no descargue, copie, capture, reenvíe ni envíe ninguna imagen íntima</strong>, ni a nosotros ni a nadie. No necesita la imagen para solicitar una revisión, y guardarla o compartirla puede causar más daño."}, "s3p2": {"en": "What can help instead: note where and when you saw it or learned of it, who alerted you, and whether you received any notice from a platform, school, or investigator. Keep any report numbers or removal confirmations. The firm can talk through the rest with you.", "es": "Lo que sí puede ayudar: anote dónde y cuándo lo vio o se enteró, quién le avisó, y si recibió algún aviso de una plataforma, escuela o investigador. Guarde cualquier número de reporte o confirmación de eliminación. El bufete puede hablar del resto con usted."}, "s3p3": {"en": "For removal help, the National Center for Missing &amp; Exploited Children runs the CyberTipline and the Take It Down service for images of minors. Adults can also report nonconsensual images to the platform where they appeared.", "es": "Para ayuda con la eliminación, el National Center for Missing &amp; Exploited Children opera la CyberTipline y el servicio Take It Down para imágenes de menores. Los adultos también pueden reportar imágenes no consensuadas en la plataforma donde aparecieron."}, "s4title": {"en": "What Happens <span class=\"accent\">Next</span>", "es": "Qué sucede <span class=\"accent\">después</span>"}, "step1": {"en": "<strong>You send your answers</strong>Only your role, your state, and a safe way to reach you.", "es": "<strong>Usted envía sus respuestas</strong>Solo su relación con el caso, su estado y una forma segura de contactarlo."}, "step2": {"en": "<strong>The firm reviews them</strong>A lawyer looks at what is known and what can be verified.", "es": "<strong>El bufete las revisa</strong>Un abogado examina lo que se sabe y lo que puede verificarse."}, "step3": {"en": "<strong>Someone from the firm contacts you</strong>At a safe time, to discuss your options. You can skip any question.", "es": "<strong>Alguien del bufete se comunica con usted</strong>En un momento seguro, para hablar de sus opciones. Puede omitir cualquier pregunta."}, "faqtitle": {"en": "Frequently <span class=\"accent\">Asked Questions</span>", "es": "Preguntas <span class=\"accent\">frecuentes</span>"}, "q1": {"en": "Do I need to send the image?", "es": "¿Necesito enviar la imagen?"}, "a1": {"en": "No. Please do not send, upload, or link to any intimate image. A description of what you know — where it appeared, when, and how you learned of it — is enough to start.", "es": "No. Por favor no envíe, suba ni enlace ninguna imagen íntima. Una descripción de lo que sabe —dónde apareció, cuándo y cómo se enteró— es suficiente para comenzar."}, "q2": {"en": "What if I don't know whether Grok was used?", "es": "¿Qué pasa si no sé si se usó Grok?"}, "a2": {"en": "You can still request a review. Tell us what points to Grok, if anything — a reply on X, a platform notice, an investigator's statement — and the firm will check what can be verified. Not knowing does not disqualify you.", "es": "Aun así puede solicitar una revisión. Díganos qué apunta a Grok, si algo —una respuesta en X, un aviso de la plataforma, la declaración de un investigador— y el bufete verificará lo que pueda comprobarse. No saberlo no lo descalifica."}, "q3": {"en": "The post is gone. Is it too late?", "es": "La publicación ya no existe. ¿Es demasiado tarde?"}, "a3": {"en": "Not necessarily. A lawyer can discuss what happened even if the post was removed. Any deadlines depend on your state and the facts, which is one reason to ask sooner rather than later.", "es": "No necesariamente. Un abogado puede hablar de lo que sucedió incluso si la publicación fue eliminada. Cualquier plazo depende de su estado y de los hechos, una razón más para preguntar cuanto antes."}, "q4": {"en": "Will my child have to be involved?", "es": "¿Tendrá que participar mi hijo o hija?"}, "a4": {"en": "A parent or legal guardian makes the request and speaks with the firm. The first conversation is with you, and you can ask how any next step would work before deciding anything.", "es": "Un padre, madre o tutor legal hace la solicitud y habla con el bufete. La primera conversación es con usted, y puede preguntar cómo funcionaría cualquier paso siguiente antes de decidir algo."}, "q5": {"en": "Does submitting this form enroll me in a lawsuit?", "es": "¿Enviar este formulario me inscribe en una demanda?"}, "a5": {"en": "No. Submitting this form does not create an attorney-client relationship and does not enroll you in any lawsuit.", "es": "No. Enviar este formulario no crea una relación abogado-cliente ni lo inscribe en ninguna demanda."}, "q6": {"en": "Is my information confidential?", "es": "¿Mi información es confidencial?"}, "a6": {"en": "Your answers are used solely to evaluate your potential claim and to communicate with you about it. You choose a safe way and time for the firm to contact you.", "es": "Sus respuestas se utilizan únicamente para evaluar su posible reclamación y para comunicarnos con usted al respecto. Usted elige una forma y un momento seguros para que el bufete lo contacte."}, "finalkicker": {"en": "Free and Confidential", "es": "Gratuito y confidencial"}, "finaltitle": {"en": "The Image Was Fake. The Harm Was Real.", "es": "La imagen era falsa. El daño fue real."}, "finallead": {"en": "If an AI tool altered your photo, or your child's, without permission, you can ask a lawyer to review it privately.", "es": "Si una herramienta de inteligencia artificial alteró su foto, o la de su hijo o hija, sin permiso, puede pedir que un abogado lo revise en privado."}, "contact": {"en": "Contact", "es": "Contacto"}, "quicklinks": {"en": "Quick Links", "es": "Enlaces rápidos"}, "link1": {"en": "Request a Private Review", "es": "Solicitar una revisión privada"}, "link2": {"en": "What Is Being Reported", "es": "Qué se está reportando"}, "link3": {"en": "Who This Review Is For", "es": "Para quién es esta revisión"}, "link4": {"en": "Questions Answered", "es": "Preguntas respondidas"}, "footcta": {"en": "A few questions. About 2 minutes.", "es": "Algunas preguntas. Unos 2 minutos."}, "disclaimer1": {"en": "<strong>Attorney advertising.</strong> [Responsible attorney name] is responsible for this page. DLL, [street address, city, state ZIP]. [phone].", "es": "<strong>Publicidad de abogados.</strong> [Nombre del abogado responsable] es responsable de esta página. DLL, [dirección, ciudad, estado, código postal]. [teléfono]."}, "disclaimer2": {"en": "This page describes allegations made in lawsuits and public reports. Allegations are not proof, and nothing here establishes that any company or person violated the law or is liable in any individual case. DLL is not affiliated with xAI, X, or Grok.", "es": "Esta página describe alegaciones hechas en demandas e informes públicos. Las alegaciones no son prueba, y nada de lo aquí expuesto establece que alguna empresa o persona haya infringido la ley o sea responsable en algún caso individual. DLL no está afiliado con xAI, X ni Grok."}, "disclaimer3": {"en": "Sending this form does not create an attorney-client relationship and does not enroll you in any lawsuit. Every case is different. Past results do not guarantee future results, and no one can promise you will recover money.", "es": "Enviar este formulario no crea una relación abogado-cliente ni lo inscribe en ninguna demanda. Cada caso es diferente. Los resultados pasados no garantizan resultados futuros, y nadie puede prometerle que recuperará dinero."}, "copyright": {"en": "&copy; 2026 DLL. All rights reserved.", "es": "&copy; 2026 DLL. Todos los derechos reservados."}, "privacy": {"en": "Privacy Policy", "es": "Política de privacidad"}, "disclaimerlink": {"en": "Disclaimer", "es": "Aviso legal"}};
+  var titles = {
+    en: "Grok AI Altered Your Photo Without Permission? | DLL",
+    es: "¿Grok AI alteró su foto sin permiso? | DLL"
+  };
+  var lang = "en";
+  var btn = document.getElementById("langToggle");
+  btn.addEventListener("click", function () {
+    lang = lang === "en" ? "es" : "en";
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute("data-i18n");
+      if (dict[key]) nodes[i].innerHTML = dict[key][lang];
+    }
+    btn.textContent = lang === "en" ? "Español" : "English";
+    btn.setAttribute("aria-label", lang === "en" ? "Cambiar a español" : "Switch to English");
+  });
+})();
+</script>
+
+<script>
+/* Auto-scroll to the top of the form after each question. */
+(function () {
+  var card = document.getElementById("form");
+  if (!card) return;
+  var interacted = false, lastH = 0, timer = null;
+  window.addEventListener("blur", function () {
+    var f = card.querySelector("iframe");
+    if (f && document.activeElement === f) interacted = true;
+  });
+  window.addEventListener("message", function (e) {
+    if (e.origin !== "https://forms.mtaa.ai") return;
+    var d = e.data;
+    if (!d || d.type !== "mtaa-form:resize" || typeof d.height !== "number") return;
+    var changed = lastH !== 0 && Math.abs(d.height - lastH) > 10;
+    lastH = d.height;
+    if (!interacted || !changed) return;
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var top = card.getBoundingClientRect().top;
+      if (top < 0) window.scrollTo({ top: window.scrollY + top - 12, behavior: "smooth" });
+    }, 150);
+  });
+})();
+</script>
+</body>
+</html>
